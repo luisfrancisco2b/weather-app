@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Container Principal -->
+    <main class="app-container">
+
+        <!-- Título Principal -->
+        <h1>☁️ Aplicativo de Tempo</h1>
+
+        <!-- Container de Busca -->
+        <div class="search-container">
+            <input type="text" id="city-input" placeholder="Digite o nome da cidade..." required>
+            <button id="search-btn">Pesquisar</button>
+        </div>
+
+        <!-- Card das Informações -->
+        <div id="weather-card" class="weather-card hidden">
+            <h2 id="city-name">Nome da Cidade</h2>
+            <p id="weather-desc">Nublado</p>
+
+            <div class="temp-container">
+                <span id="temperature">0</span> °C
+            </div>
+
+            <div class="details">
+                <p>💧 Umidade: <span id="humidity">0</span>%</p>
+                <p>💨 Vento <span id="wind">0</span> Km/h</p>
+            </div>
+        </div>
+
+        <!-- Mensagem de erro -->
+        <p id="erro-message" class="erro-message hidden">Cidade não encontrada! Tente novamente.</p>
+    </main>
+
+    <footer id="footer">
+        <p>&copy All Rights Reserved. Powered By Luis Francisco <span id="year"></span></p>
+    </footer>
+
+</body>
+
+</html>
