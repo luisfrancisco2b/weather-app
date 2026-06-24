@@ -1,0 +1,6 @@
+# Configurações locais do VS Code
+.vscode/
+
+# Arquivo de variáveis de ambiente (onde vamos esconder a chave de API)
+.env
+*.env

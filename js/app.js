@@ -56,6 +56,13 @@ btnSearch.addEventListener("click", () => {
   }
 });
 
+// Ativa a busca ao pressionar a tecla "Enter" no input
+cityInput.addEventListener("keypress", (event) => {
+  if (event.key === "Enter") {
+    btnSearch.click(); // Dispara o clique do botão automaticamente
+  }
+});
+
 // Função para atualizar o ano no rodapé
 const ano = document.getElementById("year");
 ano.textContent = new Date().getFullYear();

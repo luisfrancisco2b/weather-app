@@ -4,6 +4,13 @@ A modern, responsive, and elegant web application for real-time weather inquirie
 
 ---
 
+## 📸 Preview
+
+<p align="center">
+  <img src="./img/desktop-preview.png" alt="Desktop Preview" width="65%">
+  <img src="./img/mobile-preview.png" alt="Mobile Preview" width="28%" style="margin-left: 2%;">
+</p>
+
 ## 🚀 Technologies Used
 
 - **HTML5:** Semantic structuring of the user interface.
@@ -38,17 +45,18 @@ git clone https://github.com/luisfrancisco2b/weather-app
 
 ### 2. Navigate to the project folder
 
+```bash
 cd weather-app
+```
 
 ### 3. 🚀 Running the Project
 
-```bash
 Since this is a front-end application, you can run it directly.
 
 Open Open the `index.html` file in your browser, or run it using an extension like **Live Server** in VS Code:
 
 http://127.0.0.1:5500/index.html
-```
+
 ## 👨‍💻 Author
 
 Luis Francisco
